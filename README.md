@@ -43,23 +43,36 @@
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:4361EE,100:7209B7&height=70&section=header&text=%F0%9F%9B%A0%EF%B8%8F%20Tech%20Stack&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Tech Stack" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,html,css,postgres,python&perline=9" alt="Core stack" />
+**Languages**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,python" alt="JavaScript, TypeScript, Python" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,eclipse&perline=5" alt="Tools" />
+**Frontend**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react" alt="HTML5, CSS3, React.js" />
+</p>
+
+**Backend and Full-Stack**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express.js" />
+</p>
+
+**Database**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
+</p>
+
+**Tools and IDEs**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm,eclipse,git,github" alt="VS Code, PyCharm, Eclipse, Git, GitHub" />
   <img src="https://img.shields.io/badge/Cursor-AI%20Editor-black?style=for-the-badge&logoColor=white" alt="Cursor AI Editor" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
 </p>
 
 <p align="center">
@@ -80,15 +93,6 @@
 - ⚛️ React - HackerRank
 - 🤖 Claude Code in Action - Anthropic
 - 💼 Employability Skills: Job Ready (With AI) - Wadhwani Foundation
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7209B7,100:4361EE&height=70&section=header&text=%F0%9F%93%8A%20GitHub%20Stats&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ponnarasuv&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ponnarasuv&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F72585,100:7209B7&height=70&section=header&text=%F0%9F%8C%90%20Find%20Me%20Online&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Find Me Online" />
