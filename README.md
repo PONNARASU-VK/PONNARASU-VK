@@ -50,7 +50,7 @@
 **Backend and Full-Stack**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django&theme=dark" alt="Node.js, Express.js, Django" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express alt="Node.js, Express.js" />
 </p>
 
 **Database**
