@@ -32,11 +32,6 @@
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7209B7,100:F72585&height=70&section=header&text=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20About%20Me&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="About Me" />
 </p>
 
-<!-- Animated developer GIF -->
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Developer coding" />
-</p>
-
 - 🎓 Pursuing a **Master of Computer Applications (MCA)** at **Vels University**, Chennai (expected graduation: April 2027).
 - 💻 Full-stack developer working with **JavaScript, TypeScript, Node.js, Express.js, React.js, SQL and Python**.
 - 🧠 Solid foundation in **data structures and algorithms**, **object-oriented programming** and **database management systems**.
@@ -46,22 +41,6 @@
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:4361EE,100:7209B7&height=70&section=header&text=%F0%9F%9B%A0%EF%B8%8F%20Tech%20Stack&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Tech Stack" />
-</p>
-
-<!-- Animated PERN Stack -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=800&size=30&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&height=65&lines=PERN+Stack+Developer+%F0%9F%9A%80;PostgreSQL+%7C+Express.js+%7C+React.js+%7C+Node.js;Frontend+%E2%86%92+Backend+%E2%86%92+Database;Building+Full-Stack+Applications" alt="PERN Stack Developer" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,express,react,nodejs&theme=dark" alt="PERN Stack" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 </p>
 
 **Languages**
@@ -115,25 +94,6 @@
 - 🤖 Claude Code in Action - Anthropic
 - 💼 Employability Skills: Job Ready (With AI) - Wadhwani Foundation
 
-<!-- GitHub Statistics -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7209B7,100:4361EE&height=70&section=header&text=GitHub%20Statistics&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="GitHub Statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ponnarasuv&show_icons=true&theme=tokyonight&hide_border=true&title_color=F72585&icon_color=FF9F1C" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ponnarasuv&layout=compact&theme=tokyonight&hide_border=true&title_color=F72585" width="40%" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ponnarasuv&theme=tokyonight&hide_border=true&ring=F72585&fire=FF9F1C&currStreakLabel=F72585" alt="GitHub Streak" />
-</p>
-
-<!-- Contribution Activity Graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ponnarasuv&bg_color=0d1117&color=F72585&line=7209B7&point=FF9F1C&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F72585,100:7209B7&height=70&section=header&text=%F0%9F%8C%90%20Find%20Me%20Online&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Find Me Online" />
 </p>
@@ -145,11 +105,6 @@
   <a href="https://leetcode.com/u/Ponnarasu_vk/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://www.hackerrank.com/profile/ponnarasu_vk"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
   <a href="https://www.geeksforgeeks.org/profile/ponnarasuvk?tab=overview"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
-</p>
-
-<!-- Animated closing message -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=900&color=F72585&center=true&vCenter=true&width=750&height=55&lines=Thanks+for+visiting+my+profile!+%E2%9D%A4%EF%B8%8F;Let's+connect+and+build+together!+%F0%9F%9A%80;Keep+Learning.+Keep+Building.+Keep+Growing." alt="Closing animation" />
 </p>
 
 <p align="center">
