@@ -1,3 +1,4 @@
+
 <!-- Animated colorful header -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F72585,35:7209B7,70:4361EE,100:FF9F1C&height=230&section=header&text=Ponnarasu%20V&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Developer&descSize=22&descAlignY=58" alt="Ponnarasu V banner" />
@@ -81,8 +82,7 @@
 
 | Project | Stack | Description | Live |
 | :-- | :-- | :-- | :-- |
-| **Placement Portal** | Django, Django REST Framework, React.js, SQL | Students register, browse job openings and apply. Admins post jobs and review applicants. Token-based authentication and a responsive React.js frontend. | [Open](http://placement-portalpage.netlify.app/) |
-| **Expense Tracker** | Python, Django, React.js, SQL | Record income and expenses, set monthly budgets and view category-wise summaries. Secure login, full CRUD, and search and filter features. | [Open](https://expense-trackerssss.netlify.app/) |
+| **CodeTrail – Social DSA Roadmap & Progress Tracking Platform** | PostgreSQL, Express.js, React.js, Node.js (PERN) | Full-stack DSA progress tracking platform featuring 250 problems across 18 topics, interactive roadmaps, revision notes, progress dashboards, XP, badges, streaks and leaderboards. Built with REST APIs, session-based authentication, bcrypt password hashing and a relational PostgreSQL database. | [Open](https://codetrail-two.vercel.app/) |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:FF9F1C,100:F72585&height=70&section=header&text=%F0%9F%93%9C%20Certifications&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Certifications" />
