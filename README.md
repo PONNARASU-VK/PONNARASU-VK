@@ -116,6 +116,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9F1C,35:4361EE,70:7209B7,100:F72585&height=130&section=footer&animation=twinkling" alt="footer wave" />
 </p>
-
-
-this is my github readme jsut remove the two projects and add my new project only
