@@ -82,7 +82,7 @@
 
 | Project | Stack | Description | Live |
 | :-- | :-- | :-- | :-- |
-| **CodeTrail – Social DSA Roadmap & Progress Tracking Platform** | PostgreSQL, Express.js, React.js, Node.js (PERN) | Full-stack DSA progress tracking platform featuring 250 problems across 18 topics, interactive roadmaps, revision notes, progress dashboards, XP, badges, streaks and leaderboards. Built with REST APIs, session-based authentication, bcrypt password hashing and a relational PostgreSQL database. | [Open](https://codetrail-two.vercel.app/) |
+| **CodeTrail – Interactive DSA Roadmap & Progress Tracking Platform** | PostgreSQL, Express.js, React.js, Node.js (PERN) | Full-stack DSA progress tracking platform featuring 250 problems across 18 topics, interactive roadmaps, revision notes, progress dashboards, XP, badges, streaks and leaderboards. Built with REST APIs, session-based authentication, bcrypt password hashing and a relational PostgreSQL database. | [Open](https://codetrail-two.vercel.app/) |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:FF9F1C,100:F72585&height=70&section=header&text=%F0%9F%93%9C%20Certifications&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Certifications" />
