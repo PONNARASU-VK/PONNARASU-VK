@@ -1,4 +1,3 @@
-
 <!-- Animated colorful header -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F72585,35:7209B7,70:4361EE,100:FF9F1C&height=230&section=header&text=Ponnarasu%20V&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Developer&descSize=22&descAlignY=58" alt="Ponnarasu V banner" />
@@ -76,6 +75,7 @@
   <img src="https://img.shields.io/badge/Cursor-AI%20Editor-black?style=for-the-badge&logoColor=white" alt="Cursor AI Editor" />
 </p>
 
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F72585,100:FF9F1C&height=70&section=header&text=%F0%9F%9A%80%20Projects&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Projects" />
 </p>
@@ -83,6 +83,7 @@
 | Project | Stack | Description | Live |
 | :-- | :-- | :-- | :-- |
 | **CodeTrail – Interactive DSA Roadmap & Progress Tracking Platform** | PostgreSQL, Express.js, React.js, Node.js (PERN) | Full-stack DSA progress tracking platform featuring 250 problems across 18 topics, interactive roadmaps, revision notes, progress dashboards, XP, badges, streaks and leaderboards. Built with REST APIs, session-based authentication, bcrypt password hashing and a relational PostgreSQL database. | [Open](https://codetrail-two.vercel.app/) |
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:FF9F1C,100:F72585&height=70&section=header&text=%F0%9F%93%9C%20Certifications&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Certifications" />
@@ -115,3 +116,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9F1C,35:4361EE,70:7209B7,100:F72585&height=130&section=footer&animation=twinkling" alt="footer wave" />
 </p>
+
+
+this is my github readme jsut remove the two projects and add my new project only
